@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Meycem Meskini - Project Portfolio">
+    <meta name="author" content="Meycem Meskini">
+    <title>Projects | Meycem Meskini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-decoration">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+        <div class="star star-1">✨</div>
+        <div class="star star-2">⭐</div>
+        <div class="star star-3">💫</div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-left">
+            <div class="logo-container">
+                <img src="images/MyLogo.png" alt="Meycem Meskini Logo" class="logo">
+                <div class="logo-glow"></div>
+            </div>
+            <div class="header-text">
+                <h1>Meycem Meskini</h1>
+                <p class="subtitle">Business Intelligence Student</p>
+                <a href="https://ihec.rnu.tn/fr" class="tagline" target="_blank" rel="noopener noreferrer">IHEC Carthage 🏛️</a>
+            </div>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="portfolio.html" class="nav-link" aria-current="page">Portfolio</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="portfolio-hero">
+        <a href="index.html" class="back-link" aria-label="Back to home">← Back to Home</a>
+        <h1>My Projects</h1>
+        <p>A collection of my work in programming, AI, and data analysis</p>
+    </section>
+
+    <!-- Projects Container -->
+    <main class="projects-container">
+        
+        <!-- Project 1: Snake Game -->
+        <article class="project-detailed">
+            <div class="project-header">
+                <div class="project-image-large">
+                    <img src="images/snake.jpg" alt="Snake Game Interface">
+                </div>
+                <div class="project-info">
+                    <h2>🐍 Snake Game</h2>
+                    <div class="project-meta">
+                        <span class="meta-tag">C Programming</span>
+                        <span class="meta-tag">SDL Library</span>
+                        <span class="meta-tag">Game Development</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/meyy05/SnakeGame" class="github-btn" target="_blank" rel="noopener noreferrer" aria-label="View Snake Game on GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-description">
+                <p>Developed a classic Snake game in C using the SDL library to provide a rich graphical interface. The game features smooth real-time movement controlled by keyboard inputs, precise collision detection for walls and the snake's own body, dynamic score tracking that updates as the snake consumes food, and progressively increasing difficulty levels to keep players engaged.</p>
+                
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>Real-time rendering using SDL graphics</li>
+                    <li>Responsive keyboard controls (arrow keys)</li>
+                    <li>Collision detection for walls and self-collision</li>
+                    <li>Score tracking system</li>
+                    <li>Progressive difficulty with speed increases</li>
+                    <li>Clean and intuitive visual design</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span class="tech-badge">C Language</span>
+                    <span class="tech-badge">SDL 2.0</span>
+                    <span class="tech-badge">Event-Driven Programming</span>
+                    <span class="tech-badge">Game Logic</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Project 2: Quiz Game -->
+        <article class="project-detailed">
+            <div class="project-header">
+                <div class="project-info">
+                    <h2>❓ Quiz Game</h2>
+                    <div class="project-meta">
+                        <span class="meta-tag">C Programming</span>
+                        <span class="meta-tag">Console Application</span>
+                        <span class="meta-tag">Logic Design</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/meyy05/QuizzGame" class="github-btn" target="_blank" rel="noopener noreferrer" aria-label="View Quiz Game on GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="project-image-large">
+                    <img src="images/quiz.jpg" alt="Quiz Game Interface">
+                </div>
+            </div>
+            <div class="project-description">
+                <p>Created an interactive console-based quiz game in C where users answer multiple-choice questions and receive immediate feedback on their responses, along with a comprehensive final score. The program uses structured programming logic, loops for question iteration, and conditional statements to manage the quiz flow, validate user input, and accurately calculate results.</p>
+                
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>Multiple-choice question system</li>
+                    <li>Immediate feedback for each answer</li>
+                    <li>Final score calculation and display</li>
+                    <li>Input validation to prevent errors</li>
+                    <li>Structured question management</li>
+                    <li>Clear and user-friendly console interface</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span class="tech-badge">C Language</span>
+                    <span class="tech-badge">Loops & Conditionals</span>
+                    <span class="tech-badge">Input Validation</span>
+                    <span class="tech-badge">Procedural Programming</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Project 3: Candy Popularity Prediction -->
+        <article class="project-detailed">
+            <div class="project-header">
+                <div class="project-image-large">
+                    <img src="images/bonbon.jpg" alt="Candy Popularity Prediction Dashboard">
+                </div>
+                <div class="project-info">
+                    <h2>🍬 Candy Popularity Prediction</h2>
+                    <div class="project-meta">
+                        <span class="meta-tag">Python</span>
+                        <span class="meta-tag">Machine Learning</span>
+                        <span class="meta-tag">Streamlit</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/meyy05/BONBON/" class="github-btn" target="_blank" rel="noopener noreferrer" aria-label="View Candy Popularity Prediction on GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-description">
+                <p>Built an intelligent expert system in Python that predicts the popularity of candy products based on multiple features such as ingredients, packaging, price, and marketing factors. The system leverages machine learning algorithms trained on historical data to make accurate predictions. The solution is deployed through an interactive Streamlit web interface that allows users to input various candy parameters and instantly view popularity predictions with visual analytics.</p>
+                
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>Machine learning predictive model</li>
+                    <li>Data analysis and preprocessing</li>
+                    <li>Interactive Streamlit web application</li>
+                    <li>Real-time predictions with visualizations</li>
+                    <li>Multiple feature input support</li>
+                    <li>User-friendly interface for non-technical users</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span class="tech-badge">Python</span>
+                    <span class="tech-badge">Scikit-learn</span>
+                    <span class="tech-badge">Pandas</span>
+                    <span class="tech-badge">Streamlit</span>
+                    <span class="tech-badge">Data Analysis</span>
+                    <span class="tech-badge">Machine Learning</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Project 4: Dams in Tunisia -->
+        <article class="project-detailed">
+            <div class="project-header">
+                <div class="project-image-large">
+                    <img src="images/barrage.jpg" alt="Daily Situation of Dams in Tunisia Dashboard">
+                </div>
+                <div class="project-info">
+                    <h2>💧 Daily Situation of Dams in Tunisia</h2>
+                    <div class="project-meta">
+                        <span class="meta-tag">Python</span>
+                        <span class="meta-tag">Pandas</span>
+                        <span class="meta-tag">Data Visualization</span>
+                        <span class="meta-tag">Streamlit</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/meyy05/Barrages_Tunisie" class="github-btn" target="_blank" rel="noopener noreferrer" aria-label="View Dams Dashboard on GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-description">
+                <p>Designed an interactive data science dashboard in Python to visualize and analyze the daily situation of dams in Tunisia. The dashboard presents key indicators such as water storage levels, capacity percentages, and historical evolution using dynamic charts and tables. Built with Streamlit, it enables users to explore data intuitively and gain insights into water resource management.</p>
+                
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>Interactive data visualization</li>
+                    <li>Daily and historical dam statistics</li>
+                    <li>Clean and responsive dashboard design</li>
+                    <li>Data preprocessing and analysis</li>
+                    <li>Real-time exploration of datasets</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span class="tech-badge">Python</span>
+                    <span class="tech-badge">Pandas</span>
+                    <span class="tech-badge">Streamlit</span>
+                    <span class="tech-badge">Data Analysis</span>
+                    <span class="tech-badge">Data Science</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Project 5: Library Management System -->
+        <article class="project-detailed">
+            <div class="project-header">
+                <div class="project-image-large">
+                    <img src="images/gestionBibliothèque.png" alt="Library Management System Interface">
+                </div>
+                <div class="project-info">
+                    <h2>📚 Library Management System – IHEC Carthage</h2>
+                    <div class="project-meta">
+                        <span class="meta-tag">C#</span>
+                        <span class="meta-tag">WinForms</span>
+                        <span class="meta-tag">Desktop Application</span>
+                        <span class="meta-tag">Database</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/meyy05/GestionBiblioth-que" class="github-btn" target="_blank" rel="noopener noreferrer" aria-label="View Library System on GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-description">
+                <p>Developed a desktop-based Library Management System in C# for the IHEC Carthage library. The application allows efficient management of books, students, and borrowing operations through an intuitive and structured interface. The project focuses on event-driven programming, data organization, and user-friendly design.</p>
+                
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>Book management (add, update, delete, search)</li>
+                    <li>Student management</li>
+                    <li>Borrowing and return tracking</li>
+                    <li>Event-driven Windows Forms interface</li>
+                    <li>Structured and organized data handling</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span class="tech-badge">C#</span>
+                    <span class="tech-badge">WinForms</span>
+                    <span class="tech-badge">Event-Driven Programming</span>
+                    <span class="tech-badge">Desktop Application</span>
+                    <span class="tech-badge">Information Systems</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Project 6: BRAINWAVE'HEC -->
+        <article class="project-detailed">
+            <div class="project-header">
+                <div class="project-image-large">
+                    <img src="images/brainwave.png" alt="BRAINWAVE'HEC Application">
+                </div>
+                <div class="project-info">
+                    <h2>🧠 BRAINWAVE'HEC – Task & Exam Management</h2>
+                    <div class="project-meta">
+                        <span class="meta-tag">Java</span>
+                        <span class="meta-tag">JavaFX</span>
+                        <span class="meta-tag">Desktop Application</span>
+                        <span class="meta-tag">GUI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/meyy05/BRAINWAVE-HEC" class="github-btn" target="_blank" rel="noopener noreferrer" aria-label="View BRAINWAVE'HEC on GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-description">
+                <p>Developed a Java desktop application with a graphical interface using JavaFX to help students manage their academic tasks and exams efficiently. BRAINWAVE'HEC allows users to organize deadlines, track exams, and structure their academic workload through a clean and intuitive UI. The project emphasizes object-oriented programming, event handling, and user experience design.</p>
+                
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>Task creation and deadline management</li>
+                    <li>Exam scheduling and tracking</li>
+                    <li>Interactive JavaFX graphical interface</li>
+                    <li>Event handling and user input validation</li>
+                    <li>Structured object-oriented application design</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span class="tech-badge">Java</span>
+                    <span class="tech-badge">JavaFX</span>
+                    <span class="tech-badge">Object-Oriented Programming</span>
+                    <span class="tech-badge">GUI Design</span>
+                    <span class="tech-badge">Desktop Application</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Project 7: Discover Tunisia -->
+        <article class="project-detailed">
+            <div class="project-header">
+                <div class="project-image-large">
+                    <img src="images/map.png" alt="Interactive Map of Tunisia">
+                </div>
+                <div class="project-info">
+                    <h2>🗺️ Discover Tunisia – Interactive Map & Tourist Guide</h2>
+                    <div class="project-meta">
+                        <span class="meta-tag">HTML</span>
+                        <span class="meta-tag">CSS</span>
+                        <span class="meta-tag">JavaScript</span>
+                        <span class="meta-tag">Interactive Map</span>
+                        <span class="meta-tag">Web Application</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Nour055/Map" class="github-btn" target="_blank" rel="noopener noreferrer" aria-label="View Discover Tunisia on GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                            </svg>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-description">
+                <p>Developed an interactive web application that presents Tunisia through a dynamic and user-friendly map. Each governorate is clickable, displaying detailed descriptions, cultural highlights, and tourist attractions. The project serves as a complete digital tourist guide, offering rich information about Tunisia's geography, history, traditions, and must-visit destinations.</p>
+                
+                <p>The application also integrates an intelligent chatbot assistant that helps users explore the country, answer tourism-related questions, and suggest places to visit based on user interests. The focus of the project is interactivity, accessibility, and an engaging user experience.</p>
+                
+                <h3>Key Features:</h3>
+                <ul>
+                    <li>Interactive map of Tunisia with clickable governorates</li>
+                    <li>Detailed descriptions for each region (culture, history, tourism)</li>
+                    <li>Tourist guide with landmarks, traditions, and travel tips</li>
+                    <li>Integrated chatbot assistant for user guidance and questions</li>
+                    <li>Responsive and modern user interface</li>
+                    <li>Clean separation of structure (HTML), style (CSS), and logic (JavaScript)</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span class="tech-badge">HTML5</span>
+                    <span class="tech-badge">CSS3</span>
+                    <span class="tech-badge">JavaScript</span>
+                    <span class="tech-badge">Interactive Map</span>
+                    <span class="tech-badge">Tourism Web App</span>
+                    <span class="tech-badge">Chatbot Assistant</span>
+                </div>
+            </div>
+        </article>
+
+    </main>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-main">
+                <h3>Meycem Meskini</h3>
+                <p>Business Intelligence Student</p>
+                <p class="footer-tagline">✨ Making data beautiful, one project at a time</p>
+            </div>
+            
+            <div class="footer-social">
+                <a href="https://www.facebook.com/mey.cem" class="social-link">
+                    <img src="images/facebook.jpg" alt="Facebook">
+                </a>
+                <a href="https://www.instagram.com/mey_cem33/" class="social-link">
+                    <img src="images/instagram.png" alt="Instagram">
+                </a>
+                <a href="https://www.linkedin.com/in/meysem-meskini-74b921341/" class="social-link">
+                    <img src="images/linkedin.webp" alt="LinkedIn">
+                </a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Meycem Meskini. All Rights Reserved.</p>
+                <p>📍 88 Safaa Street, Soliman, Nabeul</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
