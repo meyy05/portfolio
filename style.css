@@ -452,6 +452,7 @@ section {
     background: var(--light);
     border-radius: 30px;
     border-left: 5px solid var(--primary);
+    border-bottom: 20px;
 }
 
 .about-description p {
